@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Form pendaftaran Identitas Anak</title>
+        <link rel="stylesheet" href="./css/tailwind.css"/>
+        <!-- link css light box js -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/css/lightbox.min.css" integrity="sha512-xtV3HfYNbQXS/1R1jP53KbFcU9WXiSA1RFKzl5hRlJgdOJm4OxHCWYpskm6lN0xp0XtKGpAfVShpbvlFH3MDAA==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+        <!-- link swiper js -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+        <!-- link remix icon -->
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+        <!-- script iconify -->
+        <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    </head>
+    <body class="body-setting">
+        <!-- bagian header -->
+        <header class="header animasi" data-aos="fade-down">
+            <nav class="navbar-mode-tablet margin">
+                
+                <a href="index.html"><img src="images/logo.svg" alt="logo tempat tumbuh" class="logo-tempat-tumbuh"></a>
+
+                <ul class="ul-mode-tablet">
+                    <li><a href="index.html" class="li-type-2">Beranda</a></li>
+                    <li><a href="#" class="li-type-2">Tentang Kami</a></li>
+                    <li><a href="#" class="li-type-1">Layanan</a></li>
+                    <li><a href="#" class="li-type-2">Kontak</a></li>
+                </ul>
+
+                <div class="div-button1-mode-tablet">
+                    <button class="button-profile"><iconify-icon icon="iconamoon:profile"></iconify-icon></button>
+                </div>
+
+                <button class="md:hidden" id="hamburger-menu-toggle">
+                    <i class="ri-menu-2-fill icon-hamburger-menu"></i>
+                </button>
+            </nav>
+        
+            <nav class="hidden navbar-mode-mobile" id="mobile-menu">
+                <div class="div-wrapper-logo-ul-and-button1-navbar-mode-mobile margin">
+                    <div class="div-logo-and-button-cancel-mode-mobile">
+                        <a href="index.html"><img src="images/logo.svg" alt="logo tempat tumbuh" class="logo-tempat-tumbuh"></a>
+                        <button id="cancel-menu-toggle"><iconify-icon icon="iconoir:cancel" class="icon-cancel-menu"></iconify-icon></button>
+                    </div>
+                    <ul class="ul-mode-mobile">
+                        <li><a href="index.html" class="li-type-2">Beranda</a></li>
+                        <li><a href="#" class="li-type-2">Tentang Kami</a></li>
+                        <li><a href="#" class="li-type-1">Layanan</a></li>
+                        <li><a href="#" class="li-type-2">Kontak</a></li>
+                    </ul>
+                    <div class="">
+                        <button class="button-profile"><iconify-icon icon="iconamoon:profile"></iconify-icon></button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="mt-12 margin">
+            <!-- steps section -->
+            <section class="relative margin-bottom">
+                <div class="div-wrapper-all-steps-in-steps-section">
+                    <!-- step 1 -->
+                    <div class="div-per-step-in-steps-section">
+                        <span class="span-type-1-per-step-in-steps-section">01</span>
+                        <h1 class="text-description-per-step-in-steps-section">Masukkan Data Anak</h1>
+                    </div>
+
+                    <!-- step 2 -->
+                    <div class="div-per-step-in-steps-section">
+                        <span class="span-type-2-per-step-in-steps-section">02</span>
+                        <h1 class="text-description-per-step-in-steps-section">Masukkan Data Orang Tua</h1>
+                    </div>
+
+                    <!-- step 3 -->
+                    <div class="div-per-step-in-steps-section opacity-70">
+                        <span class="span-type-3-per-step-in-steps-section">03</span>
+                        <h1 class="text-description-per-step-in-steps-section">Pilih Paket</h1>
+                    </div>
+                </div>
+            </section>
+
+            <!-- section form input data identitas anak -->
+            <section class="margin-bottom">
+                <div class="div-button-back-and-title-form-in-form-register-child">
+                    <button class="button-back-in-form-register-child"><iconify-icon icon="ei:arrow-left"></iconify-icon></button>
+                    <h1 class="text-title-in-form-register-child">Masukkan Data Orang Tua</h1>
+                </div>
+
+                <div class="mt-4 md:mt-5">
+                    <form action="form_pendaftaran_paket.html" class="style-form-register-child">
+                        <div class="div-wrapper-all-inputan-in-form-register-child">
+                            <div class="div-wrapper-3-inputan-in-form-register-child">
+                                <!-- inputan 1 -->
+                                <div class="div-per-inputan-in-form-register-child">
+                                    <label for="name" class="text-label-per-inputan-in-form-register-child">Nama Orang Tua</label>
+                                    <input type="text" required class="style-inputan-text-in-form-register-child" placeholder="Masukkan Nama Orang Tua">
+                                </div>
+
+                                <!-- inputan 3 -->
+                                <div class="div-per-inputan-in-form-register-child">
+                                    <label for="phone-number" class="text-label-per-inputan-in-form-register-child">Nomor Telepon</label>
+                                    <input type="tel" required class="style-inputan-text-in-form-register-child" placeholder="MasukkanNomor Telepon">
+                                </div>
+
+                                <!-- inputan 5 -->
+                                <div class="div-per-inputan-in-form-register-child">
+                                    <label for="description" class="text-label-per-inputan-in-form-register-child">Catatan Khusus</label>
+                                    <textarea name="description" id="description" class="style-inputan-text-in-form-register-child" placeholder="Masukkan Catatan Khusus"></textarea>
+                                </div>
+
+                            </div>
+
+                            <div class="flex flex-col col-span-1 row-span-1 gap-3 lg:gap-5 md:gap-y-4">
+                                <!-- inputan 2 -->
+                                <div class="div-per-inputan-in-form-register-child">
+                                    <label for="email" class="text-label-per-inputan-in-form-register-child">Email</label>
+                                    <input type="email" required class="style-inputan-text-in-form-register-child" placeholder="Masukkan Email">
+                                </div>
+
+                                <!-- inputan 4 -->
+                                <div class="div-per-inputan-in-form-register-child">
+                                    <label for="location" class="text-label-per-inputan-in-form-register-child">Alamat Lengkap</label>
+                                    <input type="text" required class="style-inputan-text-in-form-register-child" placeholder="Masukkan Alamat Lengkap">
+                                </div>
+
+                            </div>
+                        </div>
+                        <a href="form_pendaftaran_paket.html"><button class="mt-6 button1-nav lg:mt-8 md:mt-7">Selanjutnya</button></a>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <!-- footer -->
+        <footer class="footer">
+            <div class="div-wrapper-all-content-in-footer margin">
+
+                <div class="div-wrapper-logo-description-and-social-media-in-footer">
+                    <img src="images/logo footer.png" alt="logo" class="logo-in-footer">
+                    <p class="text-description-in-footer">Mulai petualangan belajar sang buah hati dari sekarang bersama kami, kami berdedikasi untuk membantu tumbuh kembangnya anak - anak.</p>
+                    <div class="div-wrapper-all-button-social-media-in-footer">
+                        <button class="button-social-media-in-footer"><iconify-icon icon="mdi:instagram"></iconify-icon></button>
+                        <button class="button-social-media-in-footer"><iconify-icon icon="mingcute:facebook-line"></iconify-icon></button>
+                        <button class="button-social-media-in-footer"><iconify-icon icon="pajamas:twitter"></iconify-icon></button>
+                        <button class="button-social-media-in-footer"><iconify-icon icon="iconoir:tiktok"></iconify-icon></button>
+                    </div>
+                </div>
+
+                <div class="div-wrapper-all-navigation-footer">
+                    <div class="div-wrapper-text-title-and-text-navigation-in-footer">
+                        <h2 class="text-title-of-navigation-in-footer">Navigasi</h2>
+                        <div class="div-wrapper-all-text-navigation-in-footer">
+                            <a href="#" class="text-per-navigation-in-footer">Beranda</a>
+                            <a href="#" class="text-per-navigation-in-footer">Tentang Kami</a>
+                            <a href="#" class="text-per-navigation-in-footer">Layanan</a>
+                            <a href="#" class="text-per-navigation-in-footer">Kontak</a>
+                        </div>
+                    </div>
+
+                    <div class="div-wrapper-text-title-and-text-navigation-in-footer">
+                        <h2 class="text-title-of-navigation-in-footer">Untuk Pengguna</h2>
+                        <div class="div-wrapper-all-text-navigation-in-footer">
+                            <a href="#" class="text-per-navigation-in-footer">Penghargaan & Peringkat Agen</a>
+                            <a href="#" class="text-per-navigation-in-footer">Kualitas & Laporan</a>
+                            <a href="#" class="text-per-navigation-in-footer">Pusat Bantuan</a>
+                            <a href="#" class="text-per-navigation-in-footer">Berita & Pembaruan</a>
+                        </div>
+                    </div>
+
+                    <div class="div-wrapper-text-title-and-text-navigation-in-footer">
+                        <h2 class="text-title-of-navigation-in-footer">Sumber Daya</h2>
+                        <div class="div-wrapper-all-text-navigation-in-footer">
+                            <a href="#" class="text-per-navigation-in-footer">Tips Kesehatan</a>
+                            <a href="#" class="text-per-navigation-in-footer">Cara Penanganan</a>
+                            <a href="#" class="text-per-navigation-in-footer">Asupan Nutrisi</a>
+                            <a href="#" class="text-per-navigation-in-footer">Komunitas Kami</a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+
+            <hr class="hr-in-footer"></hr>
+            <div class="div-wrapper-all-content-copyright-in-footer margin">
+                <div class="div-icon-and-text-copyright-in-footer">
+                    <iconify-icon icon="solar:copyright-linear" class="icon-copyright-in-footer"></iconify-icon>
+                    <p class="text-copyright-in-footer">Copyright oleh Tempat Tumbuh</p>
+                </div>
+
+                <div class="div-another-term-to-uss-in-footer">
+                    <a href="#" class="per-text-term-to-use-in-footer">Kebijakan Privasi</a>
+                    <a href="#" class="per-text-term-to-use-in-footer">Syarat dan Ketentuan Penggunaan</a>
+                    <a href="#" class="per-text-term-to-use-in-footer">Cookies</a>
+                </div>
+            </div>
+        </footer>
+
+
+
+        <!-- script for navbar mode mobile -->
+        <script src="js/nav_mobile.js"></script>
+    </body>
+</html>

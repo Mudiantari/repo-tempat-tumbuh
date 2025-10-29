@@ -1,3 +1,1058 @@
+/* import font quicksand and inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quicksand:wght@300..700&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.body-setting{
+    @apply bg-custom1 flex flex-col justify-center items-center font-Quicksand w-full
+}
+
+.margin{
+    @apply 2xl:mx-[100px] lg:mx-[80px] md:mx-[30px] mx-[24px] 3xl:mx-[10%] 4xl:mx-[16%]
+}
+
+
+.margin-bottom {
+  @apply 2xl:mb-[120px] xl:mb-[100px] lg:mb-[80px] md:mb-[70px] mb-[60px]
+}
+
+
+
+
+
+/* navbar */
+.header{
+    @apply sticky top-0 z-50 w-full bg-custom1
+}
+
+.navbar-mode-tablet{
+    @apply relative z-50 flex items-center justify-between py-5 bg-custom1
+}
+
+.logo-tempat-tumbuh{
+    @apply w-24
+}
+
+.ul-mode-tablet{
+    @apply items-center hidden md:flex lg:gap-6 md:gap-5
+}
+
+.div-button1-mode-tablet{
+    @apply hidden md:block
+}
+
+.icon-hamburger-menu{
+    @apply text-custom3 hover:text-custom2 hover:transition-all hover:duration-500 text-3xl
+}
+
+.navbar-mode-mobile{
+    @apply fixed top-0 z-50 w-full h-screen py-5 md:hidden bg-custom1
+}
+
+.div-wrapper-logo-ul-and-button1-navbar-mode-mobile{
+    @apply flex flex-col justify-start gap-10
+}
+
+.div-logo-and-button-cancel-mode-mobile{
+    @apply flex items-center justify-between
+}
+
+.icon-cancel-menu{
+    @apply text-4xl text-custom3 hover:text-custom2 hover:transition-all hover:duration-500
+}
+
+.ul-mode-mobile{
+    @apply flex flex-col gap-3
+}
+
+.li-type-1{
+    @apply lg:text-base md:text-sm text-base font-Inter text-custom2 hover:text-opacity-90 hover:transition-all hover:duration-500
+}
+
+.li-type-2{
+    @apply lg:text-base md:text-sm text-base font-Inter text-custom3 hover:text-custom2 hover:transition-all hover:duration-500
+}
+
+.button1-nav{
+    @apply bg-custom2 rounded-[5px] lg:px-[27px] px-5 lg:py-[10px] py-2 text-custom1 font-Inter lg:text-base md:text-sm text-base hover:bg-opacity-90 hover:transition-all hover:duration-500
+}
+
+.button-profile{
+    @apply text-custom3 xl:text-[48px] lg:text-[44px] md:text-[40px] text-4xl hover:text-opacity-80 hover:transition-all hover:duration-500
+}
+
+
+
+/* hero section */
+.hero-section{
+    @apply grid w-full md:grid-cols-[50%_auto] grid-cols-1 2xl:gap-14 xl:gap-12 lg:gap-10 md:gap-8 gap-0 grid-rows-1
+}
+
+.div-all-text-content-hero-section{
+    @apply col-span-1 row-span-1 md:my-auto
+}
+
+.text-title-hero-section{
+    @apply font-medium text-custom3 2xl:text-[48px] xl:text-[44px] lg:text-[40px] md:text-3xl text-4xl xs:leading-tight sm:leading-tight md:leading-tight lg:leading-tight xl:leading-tight 2xl:leading-tight
+}
+
+.span-text-title-hero-section{
+    @apply text-custom2
+}
+
+.text-description-hero-section{
+    @apply lg:mt-[10px] mt-2 font-Inter lg:text-base text-sm text-custom3 text-opacity-70
+}
+
+.div-all-button-hero-section{
+    @apply flex 2xl:mt-[35px] xl:mt-[30px] lg:mt-[25px] mt-5 items-center gap-2
+}
+
+.button-1-hero-section{
+    @apply bg-custom2 rounded-[5px] lg:px-[27px] px-5 lg:py-[10px] py-2 text-custom1 font-Inter lg:text-base md:text-sm text-base hover:bg-opacity-90 hover:transition-all hover:duration-500
+}
+
+.button-2-hero-section{
+    @apply bg-custom1 rounded-[5px] border border-custom2 lg:px-[27px] px-5 lg:py-[10px] py-2 text-custom2 font-Inter lg:text-base md:text-sm text-base hover:bg-custom2 hover:bg-opacity-5 hover:transition-all hover:duration-500
+}
+
+.div-badges-1-hero-section{
+    @apply lg:mt-[25px] 2xl:w-[55%] xl:w-[60%] lg:w-[70%] md:w-[80%] w-full mt-5 border-t border-custom3 lg:pt-4 pt-2 flex lg:gap-4 gap-2 items-center
+}
+
+.images-some-cutomer-hero-section{
+    @apply w-20
+}
+
+.text-badges-1-hero-section{
+    @apply text-xs font-Inter lg:text-sm text-custom3 text-opacity-60
+}
+
+.div-wrapper-images-and-badges-2-hero-section{
+    @apply relative hidden col-span-1 row-span-1 md:block
+}
+
+.images-1-hero-section{
+    @apply relative z-0 object-cover w-full h-full rounded-2xl
+}
+
+.div-badges-2-hero-section{
+    @apply lg:w-[90%] w-[96%] absolute z-10 2xl:bottom-10 xl:bottom-8 lg:bottom-6 bottom-4 lg:left-[5%] left-[2%] bg-custom1 rounded-2xl lg:p-4 p-3 flex justify-between gap-1
+}
+
+.div-per-point-badges-2-hero-section{
+    @apply flex items-center lg:gap-[10px] gap-1
+}
+
+.span-point-1-badges-2-hero-section{
+    @apply lg:w-[40px] lg:h-[40px] w-[28px] h-[28px] rounded-sm bg-custom6 p-1 flex justify-center text-custom1 lg:text-[32px] text-xl
+}
+
+.span-point-2-badges-2-hero-section{
+    @apply lg:w-[40px] lg:h-[40px] w-[28px] h-[28px] rounded-sm bg-custom4 p-1 flex justify-center text-custom1 lg:text-[32px] text-xl
+}
+
+.span-point-3-badges-2-hero-section{
+    @apply lg:w-[40px] lg:h-[40px] w-[28px] h-[28px] rounded-sm bg-custom5 p-1 flex justify-center text-custom1 lg:text-[32px] text-xl
+}
+
+.div--all-text-per-point-badges-2-hero-section{
+    @apply flex flex-col gap-0
+}
+
+.text-title-per-point-badges-2-hero-section{
+    @apply text-sm font-semibold text-custom3 lg:text-base
+}
+
+.text-description-per-point-badges-2-hero-section{
+    @apply text-[10px] lg:text-sm font-Inter text-custom3
+}
+
+
+
+
+
+
+/* service section */
+.service-section{
+    @apply grid xl:grid-cols-[auto_64%] md:grid-cols-[auto_60%] grid-cols-1 grid-rows-1 2xl:gap-[50px] xl:gap-[45px] lg:gap-[40px] md:gap-8 gap-4
+}
+
+.div-text-title-and-description-service-section{
+    @apply w-full col-span-1 row-span-1 my-auto
+}
+
+.text-title-service-section{
+    @apply text-2xl font-medium lg:text-4xl md:text-[28px] text-custom3 xs:leading-tight sm:leading-tight md:leading-tight lg:leading-tight xl:leading-tight 2xl:leading-tight
+}
+
+.div-per-card-service-in-service-section{
+    @apply border w-full border-custom7 rounded-[5px] p-4 hover:border-custom2 hover:transition-all hover:duration-500
+}
+
+.span-type-1-card-service-in-service-section{
+    @apply w-[50px] h-[50px] rounded-full p-[13px] text-2xl text-custom1 bg-custom4 flex justify-center items-center
+}
+
+.span-type-2-card-service-in-service-section{
+    @apply w-[50px] h-[50px] rounded-full p-[13px] text-2xl text-custom1 bg-custom5 flex justify-center items-center
+}
+
+.span-type-3-card-service-in-service-section{
+    @apply w-[50px] h-[50px] rounded-full p-[13px] text-2xl text-custom1 bg-custom6 flex justify-center items-center
+}
+
+.span-type-4-card-service-in-service-section{
+    @apply w-[50px] h-[50px] rounded-full p-[13px] text-2xl text-custom1 bg-custom2 flex justify-center items-center
+}
+
+.text-title-per-card-service-in-service-section{
+    @apply mt-4 text-base font-medium lg:mt-5 lg:text-lg text-custom3
+}
+
+.text-description-per-card-service-in-service-section{
+    @apply mt-3 text-sm lg:mt-4 font-Inter text-custom3 text-opacity-60 line-clamp-6
+}
+
+
+
+
+
+
+
+
+
+/* about us section */
+.about-us-section{
+    @apply grid grid-cols-1 grid-rows-1 gap-0 md:grid-cols-2 2xl:gap-10 xl:gap-9 lg:gap-8 md:gap-7
+}
+
+.images-1-about-us-section{
+    @apply w-full h-full col-span-1 row-span-1 rounded-[10px] object-cover md:block hidden
+}
+
+.div-all-text-content-about-us-section{
+    @apply w-full col-span-1 row-span-1 my-auto
+}
+
+.div-wrapper-some-point-in-about-us-section{
+    @apply xl:mt-[30px] lg:mt-[25px] mt-5 lg:pt-4 pt-2 border-t border-custom3 lg:w-[85%] w-full gap-8 md:overflow-x-hidden overflow-x-scroll flex justify-between items-center
+}
+
+.div-per-point-in-about-us-section{
+    @apply flex flex-col flex-shrink-0 gap-2 lg:gap-4
+}
+
+.text-title-point-type-1-in-about-us-section{
+    @apply text-2xl font-medium lg:text-4xl md:text-3xl font-Inter text-custom5
+}
+
+.text-title-point-type-2-in-about-us-section{
+    @apply text-2xl font-medium lg:text-4xl md:text-3xl font-Inter text-custom4
+}
+
+.text-title-point-type-3-in-about-us-section{
+    @apply text-2xl font-medium lg:text-4xl md:text-3xl font-Inter text-custom6
+}
+
+.text-description-per-point-in-about-us-section{
+    @apply text-sm font-Inter text-custom3 lg:text-base
+}
+
+
+
+
+
+
+
+
+
+/* category section */
+.category-section{
+    @apply grid grid-cols-1 grid-rows-1 2xl:gap-[40px] xl:gap-[35px] lg:gap-[30px] md:gap-[25px] gap-4
+}
+
+.div-text-title-and-description-category-section{
+    @apply flex flex-col items-center justify-between md:flex-row
+}
+
+.text-title-category-section{
+    @apply text-2xl font-medium lg:text-4xl md:text-[28px] text-custom3 xs:leading-tight sm:leading-tight md:leading-tight lg:leading-tight xl:leading-tight 2xl:leading-tight 2xl:w-[533px] xl:w-[520px] lg:w-[500px] md:w-[350px] w-full
+}
+
+.text-description-category-section{
+    @apply mt-2 text-sm md:mt-0 font-Inter lg:text-base text-custom3 text-opacity-70 2xl:w-[373px] xl:w-[360px] lg:w-[340px] md:w-[290px] w-full
+}
+
+.div-per-card-category-in-category-section{
+    @apply rounded-[5px] pb-4 relative border border-custom7 hover:border-custom2 hover:transition-all hover:duration-500
+}
+
+.div-span-and-hr-per-card-category-in-category-section{
+    @apply relative
+}
+
+.hr-per-card-category-in-category-section{
+    @apply absolute top-[42px] z-0 w-full border border-custom7 group-hover:border-custom2 group-hover:transition-all group-hover:duration-500
+}
+
+.span-type-1-per-card-category-in-category-section{
+    @apply w-[50px] h-[50px] rounded-full p-[13px] text-2xl text-custom1 bg-custom5 flex justify-center items-center absolute z-10 top-4 left-4
+}
+
+.span-type-2-per-card-category-in-category-section{
+    @apply w-[50px] h-[50px] rounded-full p-[13px] text-2xl text-custom1 bg-custom6 flex justify-center items-center absolute z-10 top-4 left-4
+}
+
+.span-type-3-per-card-category-in-category-section{
+    @apply w-[50px] h-[50px] rounded-full p-[13px] text-2xl text-custom1 bg-custom2 flex justify-center items-center absolute z-10 top-4 left-4
+}
+
+.span-type-4-per-card-category-in-category-section{
+    @apply w-[50px] h-[50px] rounded-full p-[13px] text-2xl text-custom1 bg-custom4 flex justify-center items-center absolute z-10 top-4 left-4
+}
+
+.text-title-per-category-in-category-section{
+    @apply mx-4 mt-[82px] text-lg font-medium xl:mt-[86px] text-custom3 xl:text-xl
+}
+
+.text-description-per-category-in-category-section{
+    @apply mx-4 mt-3 lg:text-sm text-[13px] xl:mt-4 line-clamp-3 font-Inter text-custom3 text-opacity-60
+}
+
+.button-per-category-in-category-section{
+    @apply flex items-center gap-2 mx-4 mt-4 text-sm xl:mt-5 text-custom3 font-Inter lg:text-base group-hover:text-custom2 group-hover:transition-all group-hover:duration-500 group-hover:hover:gap-4 group-hover:hover:transition-all group-hover:hover:duration-500
+}
+
+
+
+
+
+
+
+
+
+/* community section */
+.community-section{
+    @apply grid md:grid-cols-2 grid-cols-1 grid-rows-1 2xl:gap-[92px] xl:gap-[82px] lg:gap-[72px] md:gap-[40px] gap-0
+}
+
+.div-all-text-content-community-section{
+    @apply w-full col-span-1 row-span-1 my-auto
+}
+
+.images-1-community-section{
+    @apply w-full h-full rounded-[10px] object-cover md:block hidden
+}
+
+
+
+
+
+
+
+
+
+/* therapist section */
+.images-therapist-per-card-therapist-in-therapist-section{
+    @apply w-full rounded-[5px] object-cover
+}
+
+.hr-per-card-therapist-in-therapist-section{
+    @apply lg:my-[10px] my-2 border border-custom7 w-full group-hover:border-custom2 group-hover:transition-all group-hover:duration-500
+}
+
+.text-name-of-therapist-per-card-therapist-in-therapist-section{
+    @apply text-lg font-medium text-custom3 xl:text-xl
+}
+
+.text-description-about-therapist-per-card-therapist-in-therapist-section{
+    @apply mt-2 lg:text-sm text-[13px] font-Inter text-custom3 text-opacity-60 line-clamp-3
+}
+
+.div-all-button-social-media-per-card-therapist-in-therapist-section{
+    @apply flex items-center mt-3 lg:mt-4 gap-[5px]
+}
+
+.button-social-media-instagram-per-card-therapist-in-therapist-section{
+    @apply flex items-center justify-center w-8 h-8 p-1 text-xl rounded-sm text-custom1 lg:text-2xl bg-custom5 hover:bg-custom8 hover:transition-all hover:duration-500
+}
+
+.button-social-media-facebook-per-card-therapist-in-therapist-section{
+    @apply flex items-center justify-center w-8 h-8 p-1 text-xl rounded-sm text-custom1 lg:text-2xl bg-custom4 hover:bg-custom9 hover:transition-all hover:duration-500
+}
+
+.button-social-media-twitter-per-card-therapist-in-therapist-section{
+    @apply flex items-center justify-center w-8 h-8 p-1 text-xl rounded-sm text-custom1 lg:text-2xl bg-custom6 hover:bg-custom10 hover:transition-all hover:duration-500
+}
+
+
+
+
+
+
+
+
+
+
+/* faq section */
+.div-wrapper-for-all-faq-in-faq-section{
+    @apply 2xl:mt-[40px] xl:mt-[35px] lg:mt-[30px] md:mt-[25px] mt-4 grid md:grid-cols-2 grid-rows-1 grid-cols-1 2xl:gap-12 xl:gap-9 lg:gap-8 md:gap-6 gap-2
+}
+
+.div-wrapper-for-4-question-in-faq-section{
+    @apply w-full col-span-1 row-span-1 flex flex-col md:gap-[10px] gap-2
+}
+
+/* style untuk animasi faq */
+.answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-in-out;
+}
+
+.question .ri-arrow-down-s-line {
+  transition-duration: 500ms;
+}
+
+.answer.open {
+  max-height: 300px;
+}
+
+.rotate-180 {
+  transform: rotate(180deg);
+}
+
+.div-faq {
+  @apply flex flex-col border border-custom7 lg:px-[17px] lg:pt-[14px] px-4 pt-3 rounded-[5px] hover:border-custom2 hover:duration-500 hover:transition-all gap-0 transition-all duration-500;
+}
+
+.div-question {
+  @apply flex justify-between gap-8 cursor-pointer relative z-0;
+}
+
+.teks-question {
+  @apply font-medium lg:text-base text-[15px] text-custom3 mr-8;
+}
+
+.icon-arrow {
+  @apply text-lg transition-all duration-500 text-custom1 text-center;
+}
+
+.hr-faq{
+    @apply border border-custom2 w-full
+}
+
+.teks-answer {
+  @apply text-custom3 font-Inter text-sm text-opacity-60 lg:mt-[10px] mt-2 lg:pb-[14px] pb-3;
+}
+
+.div-icon-arrow-faq {
+  @apply lg:w-[28px] lg:h-[28px] w-[24px] h-[24px] bg-custom2 rounded-[4px] p-1 flex justify-center items-center text-center top-0 z-10 right-0 absolute;
+}
+
+
+
+
+
+
+
+
+
+/* cta section */
+.cta-section{
+    @apply rounded-[5px] border border-custom2 2xl:px-12 2xl:py-11 xl:px-11 xl:py-10 lg:px-10 lg:py-9 md:px-9 md:py-8 px-8 py-7 grid md:grid-cols-2 grid-cols-1 grid-rows-1 2xl:gap-[85px] xl:gap-[75px] lg:gap-[65px] md:gap-[45px] gap-0
+}
+
+.div-wrapper-all-text-content-in-cta-section{
+    @apply col-span-1 row-span-1 my-auto
+}
+
+.div-wrapper-all-images-in-cta-section{
+    @apply col-span-1 row-span-1 md:grid hidden grid-cols-[auto_55%] grid-rows-1 lg:gap-[10px] gap-2
+}
+
+.div-wrapper-2-images-in-cta-section{
+    @apply grid grid-cols-1 col-span-1 grid-rows-2 row-span-1 lg:gap-[10px] gap-2
+}
+
+.style-for-images-in-cta-section{
+    @apply w-full h-full rounded-[5px] object-cover
+}
+
+
+
+
+
+
+
+
+
+/* textimoni section */
+.div-per-card-testimoni-in-testimoni-section{
+    @apply border border-custom7 rounded-[5px] p-4 hover:border-custom2 hover:transition-all hover:duration-500
+}
+
+.div-all-about-customer-per-card-testimoni-in-testimoni-section{
+    @apply flex items-center lg:gap-[10px] gap-2
+}
+
+.images-customer-per-card-testimoni-in-testimoni-section{
+    @apply rounded-full w-[45px] h-[45px] object-cover
+}
+
+.div-name-and-date-per-card-testimoni-in-testimoni-section{
+    @apply flex flex-col gap-[2px]
+}
+
+.text-name-customer-per-card-testimoni-in-testimoni-section{
+    @apply text-sm font-medium text-custom3 lg:text-base
+}
+
+.text-date-per-card-testimoni-in-testimoni-section{
+    @apply text-xs text-custom3 font-Inter text-opacity-60
+}
+
+.hr-per-card-testimoni-in-testimoni-section{
+    @apply w-full mt-4 mb-3 border lg:mt-5 lg:mb-4 border-custom7 group-hover:border-custom2 group-hover:transition-all group-hover:duration-500
+}
+
+.text-review-per-card-testimoni-in-testimoni-section{
+    @apply text-sm font-Inter text-custom3 text-opacity-60 lg:text-base
+}
+
+
+
+
+
+
+
+
+
+/* gallery section */
+.div-wrapper-all-images-in-gallery-section{
+    @apply 2xl:mt-[40px] xl:mt-[35px] lg:mt-[30px] md:mt-[25px] mt-4 grid md:grid-cols-4 md:grid-rows-3 grid-cols-2 grid-rows-5 gap-2
+}
+
+.style-1-tag-a-in-gallery-section{
+    @apply col-span-1 row-span-1 md:row-span-2
+}
+
+.style-2-tag-a-in-gallery-section{
+    @apply col-span-1 row-span-1
+}
+
+.images-in-gallery-section{
+    @apply object-cover w-full h-full rounded-[5px]
+}
+
+
+
+
+
+
+
+
+
+
+
+/* footer */
+.footer{
+    @apply w-full bg-custom3 2xl:pt-[72px] xl:pt-[62px] lg:pt-[52px] md:pt-[42px] pt-8
+}
+
+.div-wrapper-all-content-in-footer{
+    @apply flex flex-col justify-between gap-8 md:flex-row
+}
+
+.div-wrapper-logo-description-and-social-media-in-footer{
+    @apply 2xl:w-[367px] xl:w-[345px] lg:w-[335px] md:w-[300px] w-full
+}
+
+.logo-in-footer{
+    @apply w-24
+}
+
+.text-description-in-footer{
+    @apply mt-2 text-sm text-custom1 font-Inter lg:text-base
+}
+
+.div-wrapper-all-button-social-media-in-footer{
+    @apply lg:mt-[25px] md:mt-5 mt-4 flex items-center gap-[5px]
+}
+
+.button-social-media-in-footer{
+    @apply flex items-center justify-center w-8 h-8 p-1 text-xl rounded-sm text-custom2 lg:text-2xl bg-custom1 hover:bg-opacity-90 hover:transition-all hover:duration-500
+}
+
+.div-wrapper-all-navigation-footer{
+    @apply flex md:flex-row flex-col 2xl:gap-[45px] xl:gap-[40px] lg:gap-[35px] md:gap-[25px] gap-5
+}
+
+.div-wrapper-text-title-and-text-navigation-in-footer{
+    @apply flex flex-col gap-3 lg:gap-4
+}
+
+.text-title-of-navigation-in-footer{
+    @apply text-base font-semibold lg:text-lg text-custom1
+}
+
+.div-wrapper-all-text-navigation-in-footer{
+    @apply flex flex-col lg:gap-[10px] gap-2
+}
+
+.text-per-navigation-in-footer{
+    @apply text-sm text-custom1 font-Inter lg:text-base hover:text-opacity-80 hover:transition-all hover:duration-500
+}
+
+.hr-in-footer{
+    @apply w-full border border-custom1 2xl:mt-[67px] xl:mt-[57px] lg:mt-[47px] md:mt-[37px] mt-[27px]
+}
+
+.div-wrapper-all-content-copyright-in-footer{
+    @apply flex flex-col justify-between gap-3 py-3 md:items-center md:flex-row
+}
+
+.div-icon-and-text-copyright-in-footer{
+    @apply flex items-center gap-2
+}
+
+.icon-copyright-in-footer{
+    @apply text-2xl text-custom1
+}
+
+.text-copyright-in-footer{
+    @apply text-sm font-medium font-Inter text-opacity-80 text-custom1
+}
+
+.div-another-term-to-uss-in-footer{
+    @apply flex flex-col gap-1 md:flex-row lg:gap-5 md:gap-4
+}
+
+.per-text-term-to-use-in-footer{
+    @apply text-sm font-medium font-Inter text-opacity-80 hover:text-opacity-60 hover:transition-all hover:duration-500 text-custom1
+}
+
+
+
+
+
+
+
+
+
+
+
+/* styling untuk warna pagination */
+.parent-swiper {
+  @apply justify-start lg:mt-12 md:mt-10 mt-9 left-0 w-auto !important;
+}
+
+.parent-swiper .swiper-pagination-bullet {
+  @apply bg-custom2 border border-custom2 opacity-50 transition-all duration-200 !important;
+}
+
+.parent-swiper .swiper-pagination-bullet-active {
+  @apply bg-custom2 opacity-100 border border-custom2 w-[55px] rounded-md !important;
+}
+
+
+
+
+
+
+/* styling untuk light box agar ketika gambarnya ditampilkan, dia berada di tengah tengah layar, bukan diatas */
+#lightboxOverlay {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  height: 100% !important;
+  width: 100% !important;
+}
+
+#lightbox {
+  position: fixed !important;
+  top: 50% !important;
+  transform: translateY(-50%);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* page kategori kebutuhan anak */
+/* detail category section */
+.detail-category-section{
+    @apply grid grid-cols-1 grid-rows-1 gap-0 md:grid-cols-2 2xl:gap-11 xl:gap-10 lg:gap-9 md:gap-8
+}
+
+.images-in-detail-category-section{
+    @apply object-cover w-full h-full col-span-1 row-span-1 rounded-[5px] md:block hidden
+}
+
+.div-wrapper-all-point-in-detail-category-section{
+    @apply flex flex-col gap-2 mt-4 lg:mt-5 lg:gap-3
+}
+
+.div-per-point-in-detail-category-section{
+    @apply flex items-center gap-3 lg:gap-4
+}
+
+.number-type-1-per-point-in-detail-category-section{
+    @apply pl-1 font-medium text-[28px] text-custom4 border-l border-custom4
+}
+
+.number-type-2-per-point-in-detail-category-section{
+    @apply pl-1 font-medium text-[28px] text-custom5 border-l border-custom5
+}
+
+.number-type-3-per-point-in-detail-category-section{
+    @apply pl-1 font-medium text-[28px] text-custom6 border-l border-custom6
+}
+
+.number-type-4-per-point-in-detail-category-section{
+    @apply pl-1 font-medium text-[28px] text-custom2 border-l border-custom2
+}
+
+.text-description-per-point-in-detail-category-section{
+    @apply text-custom3 font-Inter lg:text-lg md:text-[15px] text-sm
+}
+
+
+
+
+
+
+
+
+
+/* all teachers section */
+.div-wrapper-card-all-teachers-mode-tablet-in-all-teachers-section{
+    @apply 2xl:mt-[40px] xl:mt-[35px] lg:mt-[30px] md:mt-[25px] mt-4 grid lg:grid-cols-4 lg:grid-rows-2 md:grid-cols-3 md:grid-rows-3 md:gap-x-4 lg:gap-y-6 md:gap-y-5
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* packages section */
+.div-wrapper-all-packages-in-packages-section{
+    @apply 2xl:mt-[40px] xl:mt-[35px] lg:mt-[30px] md:mt-[25px] mt-4 grid 2xl:grid-cols-3 2xl:grid-rows-1 md:grid-cols-2 md:grid-rows-2 grid-cols-1 grid-rows-3 lg:gap-5 md:gap-4 gap-3
+}
+
+.div-per-packages-in-packages-section{
+    @apply w-full col-span-1 row-span-1 border border-custom7 rounded-[5px] hover:border-custom2 hover:transition-all hover:duration-500 lg:p-5 p-4
+}
+
+.div-logo-and-discount-in-packages-section{
+    @apply flex items-center justify-between
+}
+
+.span-1-logo-per-packages-in-packages-section{
+    @apply w-[50px] h-[50px] rounded-full bg-custom4 p-3 flex justify-center items-center text-custom1 text-2xl
+}
+
+.span-2-logo-per-packages-in-packages-section{
+    @apply w-[50px] h-[50px] rounded-full bg-custom5 p-3 flex justify-center items-center text-custom1 text-2xl
+}
+
+.span-3-logo-per-packages-in-packages-section{
+    @apply w-[50px] h-[50px] rounded-full bg-custom6 p-3 flex justify-center items-center text-custom1 text-2xl
+}
+
+.span-discount-per-packages-in-packages-section{
+    @apply border border-custom2 bg-custom2 bg-opacity-10 rounded-[5px] px-4 py-[6px] font-medium text-custom2 lg:text-base text-[15px]
+}
+
+.text-name-of-packages-in-packages-section{
+    @apply mt-3 text-xl font-medium text-custom3 lg:text-2xl
+}
+
+.text-description-of-packages-in-packages-section{
+    @apply mt-2 text-sm text-custom3 font-Inter text-opacity-60
+}
+
+.div-price-of-packages-in-packages-section{
+    @apply flex items-end gap-2 mt-5
+}
+
+.text-price-after-discount-in-packages-section{
+    @apply font-medium text-custom3 lg:text-[28px] text-2xl
+}
+
+.text-price-before-discount-in-packages-section{
+    @apply text-lg font-medium line-through text-custom3 text-opacity-70 lg:text-xl
+}
+
+.text-duration-of-packages-in-packages-section{
+    @apply text-sm font-Inter text-custom3 text-opacity-60
+}
+
+.text-benefit-of-packages-in-packages-section{
+    @apply mt-5 text-sm text-custom3 font-Inter
+}
+
+.div-wrapper-all-benefit-in-packages-section{
+    @apply flex flex-col gap-2 mt-4
+}
+
+.div-per-benefit-of-packages-in-packages-section{
+    @apply flex md:items-center gap-1
+}
+
+.icon-check-of-packages-in-packages-section{
+    @apply text-custom3 text-2xl
+}
+
+.text-description-per-benefit-of-packages-in-packages-section{
+    @apply lg:text-sm text-[13px] font-Inter text-custom3
+}
+
+.button-per-packages-in-packages-section{
+    @apply w-full lg:mt-[25px] mt-5 lg:py-[10px] py-2 border border-custom2 rounded-[5px] text-custom2 font-Inter lg:text-base text-[15px] group-hover:bg-custom2 group-hover:text-custom1 group-hover:transition-all group-hover:duration-500 group-hover:hover:bg-opacity-90 group-hover:hover:transition-all group-hover:hover:duration-500
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* blog section */
+.images-per-blog-in-blog-section{
+    @apply w-full rounded-[5px] object-cover
+}
+
+.div-date-per-blog-in-blog-section{
+    @apply my-[5px] flex items-center gap-1
+}
+
+.icon-date-per-blog-in-blog-section{
+    @apply text-lg text-custom3 text-opacity-60
+}
+
+.text-date-per-blog-in-blog-section{
+    @apply text-[13px] font-Inter text-custom3 text-opacity-60
+}
+
+.text-title-per-blog-in-blog-section{
+    @apply text-lg font-medium text-custom3 lg:text-xl group-hover:text-custom2 group-hover:duration-500 group-hover:transition-all
+}
+
+.text-description-per-blog-in-blog-section{
+    @apply mt-2 text-sm line-clamp-2 font-Inter text-custom3 text-opacity-60
+}
+
+.button-per-blog-in-blog-section{
+    @apply flex items-center gap-2 mt-4 text-sm xl:mt-5 text-custom3 font-Inter lg:text-base group-hover:text-custom2 group-hover:transition-all group-hover:duration-500 group-hover:hover:gap-4 group-hover:hover:transition-all group-hover:hover:duration-500
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* page pendaftaran identitas anak */
+/* steps section */
+.div-wrapper-all-steps-in-steps-section{
+    @apply grid md:grid-cols-3 md:grid-rows-1 grid-cols-1 grid-rows-3 2xl:gap-[91px] xl:gap-[81px] lg:gap-[71px] md:gap-[41px] gap-6
+}
+
+.div-per-step-in-steps-section{
+    @apply flex flex-col md:items-center md:justify-center w-full col-span-1 row-span-1 gap-4 md:text-center md:gap-5
+}
+
+.span-type-1-per-step-in-steps-section{
+    @apply flex justify-center items-center lg:w-[88px] lg:h-[88px] md:w-[77px] md:h-[77px] w-[66px] h-[66px] rounded-full px-[26px] py-[22px] bg-custom5 text-custom1 font-medium lg:text-4xl text-3xl
+}
+
+.span-type-2-per-step-in-steps-section{
+    @apply flex justify-center items-center lg:w-[88px] lg:h-[88px] md:w-[77px] md:h-[77px] w-[66px] h-[66px] rounded-full px-[26px] py-[22px] bg-custom4 text-custom1 font-medium lg:text-4xl text-3xl
+}
+
+.span-type-3-per-step-in-steps-section{
+    @apply flex justify-center items-center lg:w-[88px] lg:h-[88px] md:w-[77px] md:h-[77px] w-[66px] h-[66px] rounded-full px-[26px] py-[22px] bg-custom6 text-custom1 font-medium lg:text-4xl text-3xl
+}
+
+.text-description-per-step-in-steps-section{
+    @apply text-custom3 font-medium lg:text-[28px] text-2xl
+}
+
+
+
+
+
+
+
+
+
+/* page form identitas anak */
+/* section form input data identitas anak */
+.div-button-back-and-title-form-in-form-register-child{
+    @apply flex items-center gap-4
+}
+
+.button-back-in-form-register-child{
+    @apply text-custom3 2xl:text-[48px] xl:text-[44px] lg:text-[40px] md:text-4xl text-2xl hover:text-opacity-90 hover:transition-all hover:duration-500
+}
+
+.text-title-in-form-register-child{
+    @apply font-medium text-custom3 lg:text-[28px] text-2xl
+}
+
+.style-form-register-child{
+    @apply border border-custom2 rounded-[5px] lg:p-6 md:p-5 p-4 w-full
+}
+
+.div-wrapper-all-inputan-in-form-register-child{
+    @apply w-full grid md:grid-cols-2 grid-cols-1 grid-rows-1 2xl:gap-x-[48px] xl:gap-x-[44px] lg:gap-x-[40px] md:gap-x-8 lg:gap-5 md:gap-y-4 gap-3
+}
+
+.div-wrapper-3-inputan-in-form-register-child{
+    @apply flex flex-col col-span-1 row-span-1 gap-3 lg:gap-5 md:gap-y-4
+}
+
+.div-per-inputan-in-form-register-child{
+    @apply flex flex-col w-full gap-2
+}
+
+.text-label-per-inputan-in-form-register-child{
+    @apply font-medium text-custom3 lg:text-lg md:text-base text-[15px]
+}
+
+.style-inputan-text-in-form-register-child{
+    @apply w-full p-3 border border-custom7 rounded-[5px] placeholder:text-custom3 placeholder:text-opacity-60 font-Inter text-[15px] text-custom3 outline-none focus:border-custom2 focus:transition-all focus:duration-200
+}
+
+.style-inputan-seclect-option-in-form-register-child{
+    @apply w-full p-3 border border-custom7 rounded-[5px] text-opacity-60 font-Inter text-[15px] text-custom3 outline-none focus:border-custom2 focus:transition-all focus:duration-200 appearance-none cursor-pointer
+}
+
+.span-icon-arrow-inputan-child-in-form-register-child{
+    @apply absolute pointer-events-none right-3 top-[60%]
+}
+
+.icon-arrow-inputan-child-in-form-register-child{
+    @apply text-base text-custom3 text-opacity-60
+}
+
+/* untuk memasukkan gambar */
+.div-inputan-images-form-pendaftaran-paket{
+    @apply w-full p-3 rounded-[5px] border border-custom7 bg-custom1 cursor-pointer xl:h-[100px] lg:h-[90px] md:h-[70px] h-[60px] hover:border-custom2 hover:transition-all hover:duration-500
+}
+
+.icon-images-inputan-images-form-pendaftaran-paket{
+    @apply text-custom7 lg:text-xl text-lg
+}
+
+
+
+
+
+
+/* pop up overlay */
+.div-overlay-in-form-pendaftaran-paket{
+    @apply fixed inset-0 z-50 items-center justify-center bg-opacity-50 bg-custom3
+}
+
+.div-pop-up-in-form-pendaftaran-paket{
+    @apply bg-custom1 xl:p-14 lg:p-12 md:p-10 p-6 rounded-[5px] xl:w-[40%] lg:w-[50%] md:w-[55%] w-[80%] relative flex flex-col justify-center items-center text-center
+}
+
+.icon-check-in-pop-up-in-form-pendaftaran-paket{
+    @apply text-custom2 text-[100px]
+}
+
+.text-title-pop-up-in-form-pendaftaran-paket{
+    @apply mt-6 text-custom3 font-Quicksand font-medium 2xl:text-[44px] xl:text-[40px] lg:text-4xl md:text-3xl text-2xl
+}
+
+.text-description-pop-up-in-form-pendaftaran-paket{
+    @apply mt-4 text-custom3 font-Inter text-opacity-70 lg:text-xl text-lg
+}
+
+
+
+
+
+
+
+
+
+
+/* form register and login */
+.div-wrapper-logo-and-form-register{
+    @apply flex flex-col items-center justify-center w-full my-8 2xl:my-16 xl:my-14 lg:my-12 md:my-10
+}
+
+.logo-in-register-and-login-page{
+    @apply lg:w-36 md:w-32 w-28
+}
+
+.style-form-register-and-login{
+    @apply mt-8 2xl:mt-16 xl:mt-14 md:mt-12 2xl:w-[45%] lg:w-[50%] md:w-[52%] w-[90%] bg-custom1 border border-custom2 rounded-[5px] xl:p-[48px] lg:p-[44px] md:p-[40px] p-4
+}
+
+.text-title-for-form-login-and-register-form{
+    @apply 2xl:mb-16 xl:mb-14 lg:mb-12 md:mb-10 mb-8 text-custom3 font-medium 2xl:text-[48px] xl:text-[44px] lg:text-4xl text-3xl text-center
+}
+
+.button-register-and-login{
+    @apply 2xl:my-[35px] xl:my-[30px] lg:my-[25px] my-5 w-full bg-custom2 rounded-[5px] lg:px-[27px] px-5 lg:py-[10px] py-2 text-custom1 font-Inter lg:text-base md:text-sm text-base hover:bg-opacity-90 hover:transition-all hover:duration-500
+}
+
+.text-or-login-and-register-with-another-aplication{
+    @apply text-center font-Inter text-custom3 text-[15px] text-opacity-60
+}
+
+.div-wrapper-button-for-login-and-register-with-another-aplication{
+    @apply flex items-center justify-center gap-2 my-4 lg:my-6 md:my-5 lg:gap-4 md:gap-3
+}
+
+.style-button-for-login-and-register-with-another-aplication{
+    @apply rounded-full lg:w-[50px] lg:h-[50px] md:w-[45px] md:h-[45px] w-[40px] h-[40px] border border-custom2 bg-custom2 bg-opacity-10 flex justify-center items-center lg:text-2xl text-xl hover:bg-opacity-15 hover:transition-all hover:duration-500
+}
+
+.text-already-have-account-and-havent{
+    @apply text-right text-custom2 text-opacity-60 font-Inter text-[15px]
+}
+
+.text-for-navigation-to-page-login-or-register{
+    @apply text-custom2 hover:text-opacity-80 hover:transition-all hover:duration-500
+}
+
+.div-text-forget-password{
+    @apply flex justify-end mt-2 lg:mt-3
+}
+
+.text-forget-password{
+    @apply text-custom2 font-Inter text-opacity-60 text-[15px] hover:text-opacity-80 hover:transition-all hover:duration-500
+}

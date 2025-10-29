@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login</title>
+        <link rel="stylesheet" href="./css/tailwind.css"/>
+        <!-- link css light box js -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/css/lightbox.min.css" integrity="sha512-xtV3HfYNbQXS/1R1jP53KbFcU9WXiSA1RFKzl5hRlJgdOJm4OxHCWYpskm6lN0xp0XtKGpAfVShpbvlFH3MDAA==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+        <!-- link swiper js -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+        <!-- link remix icon -->
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+        <!-- script iconify -->
+        <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    </head>
+    <body class="body-setting">
+        <div class="div-wrapper-logo-and-form-register margin">
+            <img src="images/logo.svg" alt="logo tempat tumbuh" class="logo-in-register-and-login-page">
+            
+            <form action="form_pendaftaran_anak.html" class="style-form-register-and-login">
+                <h1 class="text-title-for-form-login-and-register-form">Masuk</h1>
+                <!-- inputan 1 -->
+                <div class="mt-3 div-per-inputan-in-form-register-child lg:mt-4">
+                    <label for="username" class="text-label-per-inputan-in-form-register-child">Username</label>
+                    <input type="text" required class="style-inputan-text-in-form-register-child" placeholder="Masukkan Username">
+                </div>
+
+                <!-- inputan 2 -->
+                <div class="mt-3 div-per-inputan-in-form-register-child lg:mt-4">
+                    <label for="password" class="text-label-per-inputan-in-form-register-child">Password</label>
+                    <input type="password" required class="style-inputan-text-in-form-register-child" placeholder="Masukkan Password">
+                </div>
+
+                <div class="div-text-forget-password">
+                    <a href="#" class="text-forget-password">Lupa Password?</a>
+                </div>
+
+                <a href="form_pendaftaran_anak.html"><button class="button-register-and-login">Masuk</button></a>
+
+                <p class="text-or-login-and-register-with-another-aplication">Atau daftar dengan</p>
+                <div class="div-wrapper-button-for-login-and-register-with-another-aplication">
+                    <button class="style-button-for-login-and-register-with-another-aplication"><iconify-icon icon="material-icon-theme:google"></iconify-icon></button>
+                    <button class="style-button-for-login-and-register-with-another-aplication"><iconify-icon icon="logos:facebook"></iconify-icon></button>
+                    <button class="style-button-for-login-and-register-with-another-aplication"><iconify-icon icon="cib:apple"></iconify-icon></button>
+                </div>
+                <p class="text-already-have-account-and-havent">Belum punya akun? <a href="register.html" class="text-for-navigation-to-page-login-or-register">Daftar</a></p>
+            </form>
+        </div>
+
+    </body>
+</html>

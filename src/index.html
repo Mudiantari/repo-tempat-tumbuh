@@ -1,21 +1,742 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <meta charset="utf-8" />
-
-        <title>Tailwind quick start</title>
-        <meta
-            name="viewport"
-            content="width=device-width, initial-scale=1, shrink-to-fit=no"
-        />
-        <link rel="stylesheet" href="./css/tailwind.css" />
+        <meta charset="utf-8"/>
+        <title>Main Page</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+        <link rel="stylesheet" href="./css/tailwind.css"/>
+        <!-- link css light box js -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/css/lightbox.min.css" integrity="sha512-xtV3HfYNbQXS/1R1jP53KbFcU9WXiSA1RFKzl5hRlJgdOJm4OxHCWYpskm6lN0xp0XtKGpAfVShpbvlFH3MDAA==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+        <!-- link swiper js -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+        <!-- link remix icon -->
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+        <!-- script iconify -->
+        <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
     </head>
-    <body>
-        <div
-            class="min-h-screen flex lg:bg-red-400 flex-col items-center bg-gray-700 justify-center"
-        >
-            <h1 class="text-5xl text-white font-sans mb-2">Hello World!</h1>
-            <p class="text-white">Tailwind quick start</p>
-        </div>
+    <body class="body-setting">
+        <!-- bagian header -->
+        <header class="header animasi" data-aos="fade-down">
+            <nav class="navbar-mode-tablet margin">
+                
+                <a href="index.html"><img src="images/logo.svg" alt="logo tempat tumbuh" class="logo-tempat-tumbuh"></a>
+
+                <ul class="ul-mode-tablet">
+                    <li><a href="index.html" class="li-type-1">Beranda</a></li>
+                    <li><a href="#" class="li-type-2">Tentang Kami</a></li>
+                    <li><a href="#" class="li-type-2">Layanan</a></li>
+                    <li><a href="#" class="li-type-2">Kontak</a></li>
+                </ul>
+
+                <div class="div-button1-mode-tablet">
+                    <button class="button1-nav">Masuk</button>
+                </div>
+
+                <button class="md:hidden" id="hamburger-menu-toggle">
+                    <i class="ri-menu-2-fill icon-hamburger-menu"></i>
+                </button>
+            </nav>
+        
+            <nav class="hidden navbar-mode-mobile" id="mobile-menu">
+                <div class="div-wrapper-logo-ul-and-button1-navbar-mode-mobile margin">
+                    <div class="div-logo-and-button-cancel-mode-mobile">
+                        <a href="index.html"><img src="images/logo.svg" alt="logo tempat tumbuh" class="logo-tempat-tumbuh"></a>
+                        <button id="cancel-menu-toggle"><iconify-icon icon="iconoir:cancel" class="icon-cancel-menu"></iconify-icon></button>
+                    </div>
+                    <ul class="ul-mode-mobile">
+                        <li><a href="index.html" class="li-type-1">Beranda</a></li>
+                        <li><a href="#" class="li-type-2">Tentang Kami</a></li>
+                        <li><a href="#" class="li-type-2">Layanan</a></li>
+                        <li><a href="#" class="li-type-2">Kontak</a></li>
+                    </ul>
+                    <div class="">
+                        <button class="button1-nav">Masuk</button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="mt-4 margin">
+            <!-- hero section -->
+            <section class="hero-section margin-bottom">
+                <!-- all text hero section -->
+                <div class="div-all-text-content-hero-section">
+                    <h1 class="text-title-hero-section">Belajar <span class="span-text-title-hero-section">Inklusif</span> Bersama Kami Setiap Anak Bisa <span class="span-text-title-hero-section">Tumbuh</span> dan <span class="span-text-title-hero-section">Berkembang</span></h1>
+                    <p class="text-description-hero-section">Kami percaya bahwa setiap anak, tanpa terkecuali, berhak belajar dengan cara yang sesuai dengan dirinya. Platform ini membantu anak berkebutuhan khusus belajar, bermain, dan tumbuh bersama dukungan dari orang tua, guru, dan terapis terbaik.</p>
+                    <div class="div-all-button-hero-section">
+                        <button class="button-1-hero-section">Mulai Sekarang</button>
+                        <button class="button-2-hero-section">Kegiatan Kami</button>
+                    </div>
+
+                    <div class="div-badges-1-hero-section">
+                        <img src="images/images badges.svg" alt="some customer images" class="images-some-cutomer-hero-section">
+                        <p class="text-badges-1-hero-section">7k Ulasan | 234k+ Pelanggan Puas</p>
+                    </div>
+                </div>
+
+                <!-- images and badges 2 hero section -->
+                <div class="div-wrapper-images-and-badges-2-hero-section">
+                    <img src="images/images 1 hero section.svg" alt="young woman who is teaching" class="images-1-hero-section">
+                    <div class="div-badges-2-hero-section">
+                        <!-- point 1 -->
+                        <div class="div-per-point-badges-2-hero-section">
+                            <span class="span-point-1-badges-2-hero-section"><iconify-icon icon="ph:chalkboard-teacher-light"></iconify-icon></span>
+                            <div class="div--all-text-per-point-badges-2-hero-section">
+                                <h2 class="text-title-per-point-badges-2-hero-section">42+</h2>
+                                <p class="text-description-per-point-badges-2-hero-section">Guru Privat</p>
+                            </div>
+                        </div>
+
+                        <!-- point 2 -->
+                        <div class="div-per-point-badges-2-hero-section">
+                            <span class="span-point-2-badges-2-hero-section"><iconify-icon icon="fluent:people-24-regular"></iconify-icon></span>
+                            <div class="div--all-text-per-point-badges-2-hero-section">
+                                <h2 class="text-title-per-point-badges-2-hero-section">200k+</h2>
+                                <p class="text-description-per-point-badges-2-hero-section">Pelanggan Puas</p>
+                            </div>
+                        </div>
+
+                        <!-- point 3 -->
+                        <div class="div-per-point-badges-2-hero-section">
+                            <span class="span-point-3-badges-2-hero-section"><iconify-icon icon="ph:video-light"></iconify-icon></span>
+                            <div class="div--all-text-per-point-badges-2-hero-section">
+                                <h2 class="text-title-per-point-badges-2-hero-section">32+</h2>
+                                <p class="text-description-per-point-badges-2-hero-section">Video Panduan</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- service section -->
+            <section class="margin-bottom service-section">
+                <div class="div-text-title-and-description-service-section">
+                    <h1 class="text-title-service-section">Semua <span class="span-text-title-hero-section">Dukungan</span> dan <span class="span-text-title-hero-section">Layanan</span> Kami Sediakan dalam <span class="span-text-title-hero-section">Satu Tempat</span></h1>
+                    <p class="text-description-hero-section">Dari bantuan guru ke rumah dan konsultasi terapis, semuanya kami rancang agar proses belajar anak berkebutuhan khusus jadi lebih mudah dan menyenangkan.</p>
+                </div>
+
+                <div class="w-full swiper card-service">
+                    <div class="swiper-wrapper">
+                        <!-- slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-service-in-service-section">
+                                <span class="span-type-1-card-service-in-service-section"><iconify-icon icon="ph:chalkboard-teacher-light"></iconify-icon></span>
+                                <h2 class="text-title-per-card-service-in-service-section">Pengajar Secara Privat</h2>
+                                <p class="text-description-per-card-service-in-service-section">Temukan guru terbaik yang siap datang ke rumah Anda sesuai kebutuhan anak. Belajar jadi lebih personal, nyaman, dan penuh perhatian kepada anak anda.</p>
+                            </div>
+                        </div>
+
+                        <!-- slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-service-in-service-section">
+                                <span class="span-type-2-card-service-in-service-section"><iconify-icon icon="ph:video-light"></iconify-icon></span>
+                                <h2 class="text-title-per-card-service-in-service-section">Panduan Orang Tua</h2>
+                                <p class="text-description-per-card-service-in-service-section">Akses artikel dan video panduan untuk membantu orang tua serta guru memahami cara mengajar yang tepat bagi anak - anak yang memiliki kebutuhan khusus.</p>
+                            </div>
+                        </div>
+
+                        <!-- slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-service-in-service-section">
+                                <span class="span-type-3-card-service-in-service-section"><iconify-icon icon="fluent:people-community-48-regular"></iconify-icon></span>
+                                <h2 class="text-title-per-card-service-in-service-section">Dukungan Komunitas</h2>
+                                <p class="text-description-per-card-service-in-service-section">Bergabung dengan komunitas inklusif untuk berbagi pengalaman, saling menguatkan, dan belajar dari perjalanan orang tua serta guru lainnya.</p>
+                            </div>
+                        </div>
+
+                        <!-- slide 4 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-service-in-service-section">
+                                <span class="span-type-4-card-service-in-service-section"><iconify-icon icon="mdi:progress-clock"></iconify-icon></span>
+                                <h2 class="text-title-per-card-service-in-service-section">Konsultasi Terapis</h2>
+                                <p class="text-description-per-card-service-in-service-section">Konsultasikan perkembangan anak Anda dengan terapis dan ahli pendidikan khusus untuk mendapatkan saran yang sesuai dan solutif.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="parent-swiper">
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- about us section -->
+            <section class="about-us-section margin-bottom">
+                <img src="images/images 1 about us section.svg" alt="a teacher playing with a child" class="images-1-about-us-section">
+
+                <div class="div-all-text-content-about-us-section">
+                    <h1 class="text-title-service-section">Pendidikan yang <span class="span-text-title-hero-section">Dirancang Khusus</span> untuk <span class="span-text-title-hero-section">Membantu Anak</span> Berkebutuhan Khusus Belajar</h1>
+                    <p class="text-description-hero-section">Kami menghadirkan layanan guru untuk mendukung pendidikan inklusif. Dengan layanan guru privat, panduan bagi orang tua, serta layanan terapis, kami ingin memastikan setiap anak mendapat kesempatan belajar yang setara dan dapat tumbuh dan berkembang.</p>
+                    <div class="div-wrapper-some-point-in-about-us-section">
+                        <!-- point 1 -->
+                        <div class="div-per-point-in-about-us-section">
+                            <h2 class="text-title-point-type-1-in-about-us-section">210+</h2>
+                            <p class="text-description-per-point-in-about-us-section">Member Aktif</p>
+                        </div>
+
+                        <!-- point 2 -->
+                        <div class="div-per-point-in-about-us-section">
+                            <h2 class="text-title-point-type-2-in-about-us-section">5+</h2>
+                            <p class="text-description-per-point-in-about-us-section">Tahun Pengalaman</p>
+                        </div>
+
+                        <!-- point 3 -->
+                        <div class="div-per-point-in-about-us-section">
+                            <h2 class="text-title-point-type-3-in-about-us-section">475+</h2>
+                            <p class="text-description-per-point-in-about-us-section">Anak Terbantu</p>
+                        </div>
+                    </div>
+
+                    <div class="div-all-button-hero-section">
+                        <button class="button-1-hero-section">Mulai Sekarang</button>
+                        <button class="button-2-hero-section">Kegiatan Kami</button>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- category section -->
+            <section class="margin-bottom category-section">
+                <!-- div text title and description -->
+                <div class="div-text-title-and-description-category-section">
+                    <h1 class="text-title-category-section">Setiap Anak <span class="span-text-title-hero-section">Unik</span> dan Setiap <span class="span-text-title-hero-section">Kebutuhan Mereka</span> itu <span class="span-text-title-hero-section">Berbeda</span></h1>
+                    <p class="text-description-category-section">Pilih kategori anak untuk menyesuaikan konten dan pendekatan belajar. Dapatkan pemilihan guru yang terampil di bidangnya berdasarkan kateori kebutuhan anak anda.</p>
+                </div>
+
+                <!-- div all category -->
+                <div class="w-full swiper special-needs-children-category-card">
+                    <div class="swiper-wrapper">
+                        <!-- slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-category-in-category-section group">
+                                <div class="div-span-and-hr-per-card-category-in-category-section">
+                                    <hr class="hr-per-card-category-in-category-section">
+                                    <span class="span-type-1-per-card-category-in-category-section"><iconify-icon icon="material-symbols-light:child-care-outline"></iconify-icon></span>
+                                </div>
+                                <h2 class="text-title-per-category-in-category-section">Anak dengan Autisme</h2>
+                                <p class="text-description-per-category-in-category-section">Anak dengan autisme membutuhkan pembelajaran yang terstruktur, visual, dan konsisten, sehingga kami akan merancang aktivitas belajar yang sesuai dengan kebutuhan anak anda.</p>
+                                <a href="kategori_kebutuhan_anak.html"><button class="button-per-category-in-category-section">Selengkapnya<iconify-icon icon="formkit:arrowright" class="text-xs"></iconify-icon></button></a>
+                            </div>
+                        </div>
+
+                        <!-- slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-category-in-category-section group">
+                                <div class="div-span-and-hr-per-card-category-in-category-section">
+                                    <hr class="hr-per-card-category-in-category-section">
+                                    <span class="span-type-2-per-card-category-in-category-section"><iconify-icon icon="material-symbols-light:child-care-outline"></iconify-icon></span>
+                                </div>
+                                <h2 class="text-title-per-category-in-category-section">Anak dengan Disleksia</h2>
+                                <p class="text-description-per-category-in-category-section">Untuk anak dengan disleksia, kami sediakan metode membaca berbasis audio, gambar, dan permainan agar proses belajar terasa ringan dan penuh semangat serta menyenangkan</p>
+                                <button class="button-per-category-in-category-section">Selengkapnya<iconify-icon icon="formkit:arrowright" class="text-xs"></iconify-icon></button>
+                            </div>
+                        </div>
+
+                        <!-- slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-category-in-category-section group">
+                                <div class="div-span-and-hr-per-card-category-in-category-section">
+                                    <hr class="hr-per-card-category-in-category-section">
+                                    <span class="span-type-3-per-card-category-in-category-section"><iconify-icon icon="material-symbols-light:child-care-outline"></iconify-icon></span>
+                                </div>
+                                <h2 class="text-title-per-category-in-category-section">Anak dengan ADHD</h2>
+                                <p class="text-description-per-category-in-category-section">Anak dengan ADHD sering kesulitan fokus, tapi mereka punya energi luar biasa. Kami bantu menyalurkan semangat itu lewat aktivitas interaktif dan pembelajaran berbasis permainan.</p>
+                                <button class="button-per-category-in-category-section">Selengkapnya<iconify-icon icon="formkit:arrowright" class="text-xs"></iconify-icon></button>
+                            </div>
+                        </div>
+
+                        <!-- slide 4 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-category-in-category-section group">
+                                <div class="div-span-and-hr-per-card-category-in-category-section">
+                                    <hr class="hr-per-card-category-in-category-section">
+                                    <span class="span-type-4-per-card-category-in-category-section"><iconify-icon icon="material-symbols-light:child-care-outline"></iconify-icon></span>
+                                </div>
+                                <h2 class="text-title-per-category-in-category-section">Anak dengan Tunarungu</h2>
+                                <p class="text-description-per-category-in-category-section">Dengan dukungan visual, bahasa isyarat, dan alat bantu komunikasi digital, kami bantu anak tunarungu belajar dengan percaya diri dan mandiri serta menyenangkan.</p>
+                                <button class="button-per-category-in-category-section">Selengkapnya<iconify-icon icon="formkit:arrowright" class="text-xs"></iconify-icon></button>
+                            </div>
+                        </div>
+
+                        <!-- slide 5 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-category-in-category-section group">
+                                <div class="div-span-and-hr-per-card-category-in-category-section">
+                                    <hr class="hr-per-card-category-in-category-section">
+                                    <span class="span-type-2-per-card-category-in-category-section"><iconify-icon icon="material-symbols-light:child-care-outline"></iconify-icon></span>
+                                </div>
+                                <h2 class="text-title-per-category-in-category-section">Anak dengan Tunanetra</h2>
+                                <p class="text-description-per-category-in-category-section">Anak tunanetra belajar dengan cara berbeda, tapi sama berharganya. Melalui audio interaktif dan pembelajaran taktil, kami bantu mereka menjelajah dunia dengan cara mereka sendiri.</p>
+                                <button class="button-per-category-in-category-section">Selengkapnya<iconify-icon icon="formkit:arrowright" class="text-xs"></iconify-icon></button>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="parent-swiper">
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- community section -->
+            <section class="margin-bottom community-section">
+                <!-- div all text content -->
+                <div class="div-all-text-content-community-section">
+                    <h1 class="text-title-service-section">Bergabung dalam <span class="span-text-title-hero-section">Komunitas Inklusif</span> Kami untuk Para <span class="span-text-title-hero-section">Orang Tua</span> dan <span class="span-text-title-hero-section">Guru</span></h1>
+                    <p class="text-description-hero-section">Berbagi cerita, bertanya, dan temukan dukungan dari sesama orang tua dan guru. Terhubung langsung melalui grup WhatsApp komunitas kami untuk berdiskusi dan saling menguatkan untuk satu sama lain, demi masa depan anak yang lebih baik.</p>
+                    <div class="div-all-button-hero-section">
+                        <button class="button-1-hero-section">Gabung Komunitas</button>
+                        <button class="button-2-hero-section">Kegiatan Kami</button>
+                    </div>
+                    <div class="div-badges-1-hero-section">
+                        <img src="images/images badges komunitas.svg" alt="some member community images" class="images-some-cutomer-hero-section">
+                        <p class="text-badges-1-hero-section">234k+ Member Para Orang Tua</p>
+                    </div>
+                </div>
+
+                <img src="images/images 1 community section.svg" alt="anak kecil dengan senyum manis" class="images-1-community-section">
+            </section>
+
+            <!-- therapist section -->
+            <section class="margin-bottom category-section">
+                <!-- div text title and description -->
+                <div class="div-text-title-and-description-category-section">
+                    <h1 class="text-title-category-section">Kami Menyediakan <span class="span-text-title-hero-section">Terapis Terbaik</span> untuk ke <span class="span-text-title-hero-section">Rumah Anda</span></h1>
+                    <p class="text-description-category-section">Pilih terapis berdasarkan kebutuhan anak. Lihat profil, pengalaman, dan ulasan mereka. Jadwalkan kunjungan ke rumah dengan mudah melalui sistem pemesanan online kami.</p>
+                </div>
+
+                <!-- div all therapist -->
+                <div class="w-full swiper special-needs-children-category-card">
+                    <div class="swiper-wrapper">
+                        <!-- slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="group">
+                                <img src="images/images terapis 1.svg" alt="terapis perempuan dengan senyum indah" class="images-therapist-per-card-therapist-in-therapist-section">
+                                <hr class="hr-per-card-therapist-in-therapist-section">
+                                <h2 class="text-name-of-therapist-per-card-therapist-in-therapist-section">Rani Putri, M.Psi</h2>
+                                <p class="text-description-about-therapist-per-card-therapist-in-therapist-section">Seorang pendidik inklusif dengan pengalaman 10 tahun mengajar anak berkebutuhan khusus di sekolah inklusi.</p>
+                                <div class="div-all-button-social-media-per-card-therapist-in-therapist-section">
+                                    <button class="button-social-media-instagram-per-card-therapist-in-therapist-section"><iconify-icon icon="mdi:instagram"></iconify-icon></button>
+                                    <button class="button-social-media-facebook-per-card-therapist-in-therapist-section"><iconify-icon icon="mingcute:facebook-line"></iconify-icon></button>
+                                    <button class="button-social-media-twitter-per-card-therapist-in-therapist-section"><iconify-icon icon="pajamas:twitter"></iconify-icon></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="group">
+                                <img src="images/images terapis 2.svg" alt="terapis perempuan dengan senyum indah" class="images-therapist-per-card-therapist-in-therapist-section">
+                                <hr class="hr-per-card-therapist-in-therapist-section">
+                                <h2 class="text-name-of-therapist-per-card-therapist-in-therapist-section">Melisa Hartanto, M.Ed</h2>
+                                <p class="text-description-about-therapist-per-card-therapist-in-therapist-section">Melisa telah membantu ratusan anak dengan gangguan bicara dan keterlambatan bahasa. Ia menggunakan teknik terapi wicara.</p>
+                                <div class="div-all-button-social-media-per-card-therapist-in-therapist-section">
+                                    <button class="button-social-media-instagram-per-card-therapist-in-therapist-section"><iconify-icon icon="mdi:instagram"></iconify-icon></button>
+                                    <button class="button-social-media-facebook-per-card-therapist-in-therapist-section"><iconify-icon icon="mingcute:facebook-line"></iconify-icon></button>
+                                    <button class="button-social-media-twitter-per-card-therapist-in-therapist-section"><iconify-icon icon="pajamas:twitter"></iconify-icon></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="group">
+                                <img src="images/images terapis 3.svg" alt="terapis perempuan dengan senyum indah" class="images-therapist-per-card-therapist-in-therapist-section">
+                                <hr class="hr-per-card-therapist-in-therapist-section">
+                                <h2 class="text-name-of-therapist-per-card-therapist-in-therapist-section">Nabila Sari, S.Psi</h2>
+                                <p class="text-description-about-therapist-per-card-therapist-in-therapist-section">Nabila berpengalaman 9 tahun menangani anak dengan gangguan sensorik dan keterlambatan motorik pada anak.</p>
+                                <div class="div-all-button-social-media-per-card-therapist-in-therapist-section">
+                                    <button class="button-social-media-instagram-per-card-therapist-in-therapist-section"><iconify-icon icon="mdi:instagram"></iconify-icon></button>
+                                    <button class="button-social-media-facebook-per-card-therapist-in-therapist-section"><iconify-icon icon="mingcute:facebook-line"></iconify-icon></button>
+                                    <button class="button-social-media-twitter-per-card-therapist-in-therapist-section"><iconify-icon icon="pajamas:twitter"></iconify-icon></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- slide 4 -->
+                        <div class="swiper-slide">
+                            <div class="group">
+                                <img src="images/images terapis 4.svg" alt="terapis perempuan dengan senyum indah" class="images-therapist-per-card-therapist-in-therapist-section">
+                                <hr class="hr-per-card-therapist-in-therapist-section">
+                                <h2 class="text-name-of-therapist-per-card-therapist-in-therapist-section">Clara Anindya, M.Psi</h2>
+                                <p class="text-description-about-therapist-per-card-therapist-in-therapist-section">Clara memiliki pengalaman lebih dari 6 tahun dalam menangani anak dengan gangguan emosi dan kesulitan sosial.</p>
+                                <div class="div-all-button-social-media-per-card-therapist-in-therapist-section">
+                                    <button class="button-social-media-instagram-per-card-therapist-in-therapist-section"><iconify-icon icon="mdi:instagram"></iconify-icon></button>
+                                    <button class="button-social-media-facebook-per-card-therapist-in-therapist-section"><iconify-icon icon="mingcute:facebook-line"></iconify-icon></button>
+                                    <button class="button-social-media-twitter-per-card-therapist-in-therapist-section"><iconify-icon icon="pajamas:twitter"></iconify-icon></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- slide 5 -->
+                        <div class="swiper-slide">
+                            <div class="group">
+                                <img src="images/images terapis 2.svg" alt="terapis perempuan dengan senyum indah" class="images-therapist-per-card-therapist-in-therapist-section">
+                                <hr class="hr-per-card-therapist-in-therapist-section">
+                                <h2 class="text-name-of-therapist-per-card-therapist-in-therapist-section">Melisa Hartanto, M.Ed</h2>
+                                <p class="text-description-about-therapist-per-card-therapist-in-therapist-section">Melisa telah membantu ratusan anak dengan gangguan bicara dan keterlambatan bahasa. Ia menggunakan teknik terapi wicara.</p>
+                                <div class="div-all-button-social-media-per-card-therapist-in-therapist-section">
+                                    <button class="button-social-media-instagram-per-card-therapist-in-therapist-section"><iconify-icon icon="mdi:instagram"></iconify-icon></button>
+                                    <button class="button-social-media-facebook-per-card-therapist-in-therapist-section"><iconify-icon icon="mingcute:facebook-line"></iconify-icon></button>
+                                    <button class="button-social-media-twitter-per-card-therapist-in-therapist-section"><iconify-icon icon="pajamas:twitter"></iconify-icon></button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="parent-swiper">
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- faq section -->
+            <section class="margin-bottom">
+                <!-- div text title and description -->
+                <div class="div-text-title-and-description-category-section">
+                    <h1 class="text-title-category-section"><span class="span-text-title-hero-section">Pertanyaan</span> yang <span class="span-text-title-hero-section">Sering Diajukan</span> Kepada Kami</h1>
+                    <p class="text-description-category-section">Temukan jawaban atas pertanyaan yang paling sering diajukan seputar layanan kami. Kami ingin memastikan Anda memahami setiap langkah dalam mendukung proses belajar anak.</p>
+                </div>
+
+                <!-- div all faq -->
+                <div class="div-wrapper-for-all-faq-in-faq-section">
+                    <div class="div-wrapper-for-4-question-in-faq-section">
+                        <!-- question 1 -->
+                        <div class="faq div-faq">
+                            <div class="question div-question">
+                                <h2 class="teks-question">Apa itu layanan guru privat untuk anak berkebutuhan khusus?</h2>
+                                <div class="div-icon-arrow-faq">
+                                    <i class="ri-arrow-down-s-line icon-arrow"></i>
+                                </div>
+                            </div>
+                            <div class="mt-4 answer">
+                                <hr class="hr-faq">
+                                <p class="teks-answer">Layanan ini menyediakan guru dan terapis profesional yang berpengalaman dalam mendampingi anak dengan kebutuhan khusus, seperti autisme, disleksia, ADHD, dll.</p>
+                            </div>
+                        </div>
+
+                        <!-- question 2 -->
+                        <div class="faq div-faq">
+                            <div class="question div-question">
+                                <h2 class="teks-question">Bagaimana cara memilih guru atau terapis yang sesuai?</h2>
+                                <div class="div-icon-arrow-faq">
+                                    <i class="ri-arrow-down-s-line icon-arrow"></i>
+                                </div>
+                            </div>
+                            <div class="mt-4 answer">
+                                <hr class="hr-faq">
+                                <p class="teks-answer">Anda dapat melihat profil setiap guru/terapis di halaman Guru & Terapis, termasuk spesialisasi, pengalaman, dan ulasan dari orang tua lain.</p>
+                            </div>
+                        </div>
+
+                        <!-- question 3 -->
+                        <div class="faq div-faq">
+                            <div class="question div-question">
+                                <h2 class="teks-question">Bagaimana cara mendaftar atau memesan layanan guru privat?</h2>
+                                <div class="div-icon-arrow-faq">
+                                    <i class="ri-arrow-down-s-line icon-arrow"></i>
+                                </div>
+                            </div>
+                            <div class="mt-4 answer">
+                                <hr class="hr-faq">
+                                <p class="teks-answer">Anda cukup mengisi formulir pendaftaran, setelah itu tim kami akan menghubungi Anda untuk proses pencocokan jadwal kunjungan.</p>
+                            </div>
+                        </div>
+
+                        <!-- question 4 -->
+                        <div class="faq div-faq">
+                            <div class="question div-question">
+                                <h2 class="teks-question">Apakah layanan ini hanya tersedia di kota besar saja?</h2>
+                                <div class="div-icon-arrow-faq">
+                                    <i class="ri-arrow-down-s-line icon-arrow"></i>
+                                </div>
+                            </div>
+                            <div class="mt-4 answer">
+                                <hr class="hr-faq">
+                                <p class="teks-answer">Untuk saat ini layanan kami hanya tersedia di provinsi Bali saja, dan untuk daerah di luar provinsi Bali kami belum bisa sediakan untuk saat ini.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="div-wrapper-for-4-question-in-faq-section">
+                        <!-- question 1 -->
+                        <div class="faq div-faq">
+                            <div class="question div-question">
+                                <h2 class="teks-question">Apakah saya bisa mengganti guru jika tidak cocok dengan anak?</h2>
+                                <div class="div-icon-arrow-faq">
+                                    <i class="ri-arrow-down-s-line icon-arrow"></i>
+                                </div>
+                            </div>
+                            <div class="mt-4 answer">
+                                <hr class="hr-faq">
+                                <p class="teks-answer">Ya, tentu. Anda dapat mengajukan pergantian guru atau terapis kapan saja tanpa biaya tambahan, agar anak tetap nyaman dan proses belajar berjalan optimal.</p>
+                            </div>
+                        </div>
+
+                        <!-- question 2 -->
+                        <div class="faq div-faq">
+                            <div class="question div-question">
+                                <h2 class="teks-question">Apakah ada laporan perkembangan anak selama proses belajar?</h2>
+                                <div class="div-icon-arrow-faq">
+                                    <i class="ri-arrow-down-s-line icon-arrow"></i>
+                                </div>
+                            </div>
+                            <div class="mt-4 answer">
+                                <hr class="hr-faq">
+                                <p class="teks-answer">Ya. Setelah beberapa sesi belajar, guru atau terapis akan memberikan laporan singkat mengenai perkembangan anak, termasuk catatan kemampuan baru dan area yang masih perlu diperkuat.</p>
+                            </div>
+                        </div>
+
+                        <!-- question 3 -->
+                        <div class="faq div-faq">
+                            <div class="question div-question">
+                                <h2 class="teks-question">Apakah orang tua boleh mendampingi anak saat sesi belajar?</h2>
+                                <div class="div-icon-arrow-faq">
+                                    <i class="ri-arrow-down-s-line icon-arrow"></i>
+                                </div>
+                            </div>
+                            <div class="mt-4 answer">
+                                <hr class="hr-faq">
+                                <p class="teks-answer">Sangat boleh, bahkan kami sangat menyarankan. Keterlibatan orang tua membantu anak merasa lebih aman dan memperkuat hubungan emosional selama proses belajar.</p>
+                            </div>
+                        </div>
+
+                        <!-- question 4 -->
+                        <div class="faq div-faq">
+                            <div class="question div-question">
+                                <h2 class="teks-question">Apakah guru akan datang langsung ke rumah?</h2>
+                                <div class="div-icon-arrow-faq">
+                                    <i class="ri-arrow-down-s-line icon-arrow"></i>
+                                </div>
+                            </div>
+                            <div class="mt-4 answer">
+                                <hr class="hr-faq">
+                                <p class="teks-answer">Ya. Guru atau terapis akan datang ke rumah sesuai jadwal yang Anda tentukan. Ini untuk kenyamanan anak anda ketika sedang belajar nanti.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- cat section -->
+            <section class="margin-bottom cta-section">
+                <div class="div-wrapper-all-text-content-in-cta-section">
+                    <h1 class="text-title-service-section">Mulai <span class="span-text-title-hero-section">Perjalanan Belajar</span> yang Inklusif Sang <span class="span-text-title-hero-section">Buah Hati</span> Anda dari <span class="span-text-title-hero-section">Sekarang</span></h1>
+                    <p class="text-description-hero-section">Gabung sekarang dan bantu anak Anda belajar dengan cara yang menyenangkan, efektif, dan penuh kasih bersama kami yang siap membantu anda.</p>
+                    <div class="div-all-button-hero-section">
+                        <button class="button-1-hero-section">Mulai Sekarang</button>
+                    </div>
+                </div>
+
+                <div class="div-wrapper-all-images-in-cta-section">
+                    <div class="div-wrapper-2-images-in-cta-section">
+                        <img src="images/images 1 cta.svg" alt="seorang guru sedang mengajar kepada seorang anak laki - laki" class="style-for-images-in-cta-section">
+                        <img src="images/images 2 cta.svg" alt="seorang guru sedang bermain dengan anak kecil" class="style-for-images-in-cta-section">
+                    </div>
+                    <img src="images/images 3 cta.svg" alt="seorang pria sedang mengajari seorang wanita muda" class="style-for-images-in-cta-section">
+                </div>
+            </section>
+
+            <!-- testimoni section -->
+            <section class="margin-bottom category-section">
+                <!-- div text title and description -->
+                <div class="div-text-title-and-description-category-section">
+                    <h1 class="text-title-category-section">Temukan <span class="span-text-title-hero-section">Cerita</span> dan <span class="span-text-title-hero-section">Pengalaman</span> dari Customer</h1>
+                    <p class="text-description-category-section">Dengarkan langsung pengalaman nyata dari pelanggan kami yang telah merasakan layanan kami. Kepercayaan mereka adalah motivasi terbesar kami untuk terus berkembang.</p>
+                </div>
+
+                <!-- div all category -->
+                <div class="w-full swiper special-needs-children-category-card">
+                    <div class="swiper-wrapper">
+                        <!-- slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-testimoni-in-testimoni-section group">
+                                <div class="div-all-about-customer-per-card-testimoni-in-testimoni-section">
+                                    <img src="images/images customer 1.svg" alt="a young man" class="images-customer-per-card-testimoni-in-testimoni-section">
+                                    <div class="div-name-and-date-per-card-testimoni-in-testimoni-section">
+                                        <h2 class="text-name-customer-per-card-testimoni-in-testimoni-section">Paul Col</h2>
+                                        <p class="text-date-per-card-testimoni-in-testimoni-section">27 Mei 2025</p>
+                                    </div>
+                                </div>
+                                <hr class="hr-per-card-testimoni-in-testimoni-section">
+                                <p class="text-review-per-card-testimoni-in-testimoni-section">Guru yang datang sangat sabar dan memahami karakter anak saya. Sekarang anak jadi lebih semangat belajar setiap hari.</p>
+                            </div>
+                        </div>
+
+                        <!-- slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-testimoni-in-testimoni-section group">
+                                <div class="div-all-about-customer-per-card-testimoni-in-testimoni-section">
+                                    <img src="images/images customer 2.svg" alt="a young woman" class="images-customer-per-card-testimoni-in-testimoni-section">
+                                    <div class="div-name-and-date-per-card-testimoni-in-testimoni-section">
+                                        <h2 class="text-name-customer-per-card-testimoni-in-testimoni-section">Alana Moi</h2>
+                                        <p class="text-date-per-card-testimoni-in-testimoni-section">30 Mei 2025</p>
+                                    </div>
+                                </div>
+                                <hr class="hr-per-card-testimoni-in-testimoni-section">
+                                <p class="text-review-per-card-testimoni-in-testimoni-section">Awalnya saya ragu, tapi setelah beberapa sesi, hasilnya luar biasa.  Anak saya mulai bisa fokus dan berani berbicara di depan.</p>
+                            </div>
+                        </div>
+
+                        <!-- slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-testimoni-in-testimoni-section group">
+                                <div class="div-all-about-customer-per-card-testimoni-in-testimoni-section">
+                                    <img src="images/images customer 3.svg" alt="a young woman" class="images-customer-per-card-testimoni-in-testimoni-section">
+                                    <div class="div-name-and-date-per-card-testimoni-in-testimoni-section">
+                                        <h2 class="text-name-customer-per-card-testimoni-in-testimoni-section">Melinda Sah</h2>
+                                        <p class="text-date-per-card-testimoni-in-testimoni-section">07 Juni 2025</p>
+                                    </div>
+                                </div>
+                                <hr class="hr-per-card-testimoni-in-testimoni-section">
+                                <p class="text-review-per-card-testimoni-in-testimoni-section">Terapisnya sangat profesional dan penuh empati. Mereka tahu kapan harus tegas dan kapan harus lembut kepada anak saya.</p>
+                            </div>
+                        </div>
+
+                        <!-- slide 4 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-testimoni-in-testimoni-section group">
+                                <div class="div-all-about-customer-per-card-testimoni-in-testimoni-section">
+                                    <img src="images/images customer 4.svg" alt="a young woman" class="images-customer-per-card-testimoni-in-testimoni-section">
+                                    <div class="div-name-and-date-per-card-testimoni-in-testimoni-section">
+                                        <h2 class="text-name-customer-per-card-testimoni-in-testimoni-section">Carlina Rey</h2>
+                                        <p class="text-date-per-card-testimoni-in-testimoni-section">20 Juni 2025</p>
+                                    </div>
+                                </div>
+                                <hr class="hr-per-card-testimoni-in-testimoni-section">
+                                <p class="text-review-per-card-testimoni-in-testimoni-section">Saya suka karena jadwalnya bisa fleksibel sesuai waktu kami. Guru juga selalu memberikan laporan perkembangan setelah selesai.</p>
+                            </div>
+                        </div>
+
+                        <!-- slide 5 -->
+                        <div class="swiper-slide">
+                            <div class="div-per-card-testimoni-in-testimoni-section group">
+                                <div class="div-all-about-customer-per-card-testimoni-in-testimoni-section">
+                                    <img src="images/images customer 2.svg" alt="a young woman" class="images-customer-per-card-testimoni-in-testimoni-section">
+                                    <div class="div-name-and-date-per-card-testimoni-in-testimoni-section">
+                                        <h2 class="text-name-customer-per-card-testimoni-in-testimoni-section">Alana Moi</h2>
+                                        <p class="text-date-per-card-testimoni-in-testimoni-section">30 Mei 2025</p>
+                                    </div>
+                                </div>
+                                <hr class="hr-per-card-testimoni-in-testimoni-section">
+                                <p class="text-review-per-card-testimoni-in-testimoni-section">Awalnya saya ragu, tapi setelah beberapa sesi, hasilnya luar biasa.  Anak saya mulai bisa fokus dan berani berbicara di depan.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="parent-swiper">
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- gallery section -->
+            <section class="margin-bottom">
+                <!-- div text title and description -->
+                <div class="div-text-title-and-description-category-section">
+                    <h1 class="text-title-category-section">Galeri <span class="span-text-title-hero-section">Kegiatan</span> dan <span class="span-text-title-hero-section">Momen Pembelajaran</span> Anak Anda</h1>
+                    <p class="text-description-category-section">Setiap senyum, langkah kecil, dan keberhasilan adalah bukti nyata bahwa setiap anak memiliki potensi luar biasa untuk tumbuh dan berkembang dengan pendekatan yang tepat.</p>
+                </div>
+
+                <div class="div-wrapper-all-images-in-gallery-section">
+                    <a href="images/images gallery 1.png" class="style-1-tag-a-in-gallery-section" data-lightbox="Gallery" data-title="Aktivitas Pembelajaran Anak"><img src="images/images gallery 1.png" alt="images" class="images-in-gallery-section"></a>
+                    <a href="images/images gallery 2.png" class="style-2-tag-a-in-gallery-section" data-lightbox="Gallery" data-title="Aktivitas Pembelajaran Anak"><img src="images/images gallery 2.png" alt="images" class="images-in-gallery-section"></a>
+                    <a href="images/images gallery 3.png" class="style-2-tag-a-in-gallery-section" data-lightbox="Gallery" data-title="Aktivitas Pembelajaran Anak"><img src="images/images gallery 3.png" alt="images" class="images-in-gallery-section"></a>
+                    <a href="images/images gallery 4.png" class="style-1-tag-a-in-gallery-section" data-lightbox="Gallery" data-title="Aktivitas Pembelajaran Anak"><img src="images/images gallery 4.png" alt="images" class="images-in-gallery-section"></a>
+                    <a href="images/images gallery 5.png" class="style-2-tag-a-in-gallery-section" data-lightbox="Gallery" data-title="Aktivitas Pembelajaran Anak"><img src="images/images gallery 5.png" alt="images" class="images-in-gallery-section"></a>
+                    <a href="images/images gallery 6.png" class="style-2-tag-a-in-gallery-section" data-lightbox="Gallery" data-title="Aktivitas Pembelajaran Anak"><img src="images/images gallery 6.png" alt="images" class="images-in-gallery-section"></a>
+                    <a href="images/images gallery 7.png" class="style-2-tag-a-in-gallery-section" data-lightbox="Gallery" data-title="Aktivitas Pembelajaran Anak"><img src="images/images gallery 7.png" alt="images" class="images-in-gallery-section"></a>
+                    <a href="images/images gallery 8.png" class="style-2-tag-a-in-gallery-section" data-lightbox="Gallery" data-title="Aktivitas Pembelajaran Anak"><img src="images/images gallery 8.png" alt="images" class="images-in-gallery-section"></a>
+                    <a href="images/images gallery 9.png" class="style-2-tag-a-in-gallery-section" data-lightbox="Gallery" data-title="Aktivitas Pembelajaran Anak"><img src="images/images gallery 9.png" alt="images" class="images-in-gallery-section"></a>
+                    <a href="images/images gallery 10.png" class="style-2-tag-a-in-gallery-section" data-lightbox="Gallery" data-title="Aktivitas Pembelajaran Anak"><img src="images/images gallery 10.png" alt="images" class="images-in-gallery-section"></a>
+                </div>
+            </section>
+        </main>
+
+
+        <!-- footer -->
+        <footer class="footer">
+            <div class="div-wrapper-all-content-in-footer margin">
+
+                <div class="div-wrapper-logo-description-and-social-media-in-footer">
+                    <img src="images/logo footer.png" alt="logo" class="logo-in-footer">
+                    <p class="text-description-in-footer">Mulai petualangan belajar sang buah hati dari sekarang bersama kami, kami berdedikasi untuk membantu tumbuh kembangnya anak - anak.</p>
+                    <div class="div-wrapper-all-button-social-media-in-footer">
+                        <button class="button-social-media-in-footer"><iconify-icon icon="mdi:instagram"></iconify-icon></button>
+                        <button class="button-social-media-in-footer"><iconify-icon icon="mingcute:facebook-line"></iconify-icon></button>
+                        <button class="button-social-media-in-footer"><iconify-icon icon="pajamas:twitter"></iconify-icon></button>
+                        <button class="button-social-media-in-footer"><iconify-icon icon="iconoir:tiktok"></iconify-icon></button>
+                    </div>
+                </div>
+
+                <div class="div-wrapper-all-navigation-footer">
+                    <div class="div-wrapper-text-title-and-text-navigation-in-footer">
+                        <h2 class="text-title-of-navigation-in-footer">Navigasi</h2>
+                        <div class="div-wrapper-all-text-navigation-in-footer">
+                            <a href="#" class="text-per-navigation-in-footer">Beranda</a>
+                            <a href="#" class="text-per-navigation-in-footer">Tentang Kami</a>
+                            <a href="#" class="text-per-navigation-in-footer">Layanan</a>
+                            <a href="#" class="text-per-navigation-in-footer">Kontak</a>
+                        </div>
+                    </div>
+
+                    <div class="div-wrapper-text-title-and-text-navigation-in-footer">
+                        <h2 class="text-title-of-navigation-in-footer">Untuk Pengguna</h2>
+                        <div class="div-wrapper-all-text-navigation-in-footer">
+                            <a href="#" class="text-per-navigation-in-footer">Penghargaan & Peringkat Agen</a>
+                            <a href="#" class="text-per-navigation-in-footer">Kualitas & Laporan</a>
+                            <a href="#" class="text-per-navigation-in-footer">Pusat Bantuan</a>
+                            <a href="#" class="text-per-navigation-in-footer">Berita & Pembaruan</a>
+                        </div>
+                    </div>
+
+                    <div class="div-wrapper-text-title-and-text-navigation-in-footer">
+                        <h2 class="text-title-of-navigation-in-footer">Sumber Daya</h2>
+                        <div class="div-wrapper-all-text-navigation-in-footer">
+                            <a href="#" class="text-per-navigation-in-footer">Tips Kesehatan</a>
+                            <a href="#" class="text-per-navigation-in-footer">Cara Penanganan</a>
+                            <a href="#" class="text-per-navigation-in-footer">Asupan Nutrisi</a>
+                            <a href="#" class="text-per-navigation-in-footer">Komunitas Kami</a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+
+            <hr class="hr-in-footer"></hr>
+            <div class="div-wrapper-all-content-copyright-in-footer margin">
+                <div class="div-icon-and-text-copyright-in-footer">
+                    <iconify-icon icon="solar:copyright-linear" class="icon-copyright-in-footer"></iconify-icon>
+                    <p class="text-copyright-in-footer">Copyright oleh Tempat Tumbuh</p>
+                </div>
+
+                <div class="div-another-term-to-uss-in-footer">
+                    <a href="#" class="per-text-term-to-use-in-footer">Kebijakan Privasi</a>
+                    <a href="#" class="per-text-term-to-use-in-footer">Syarat dan Ketentuan Penggunaan</a>
+                    <a href="#" class="per-text-term-to-use-in-footer">Cookies</a>
+                </div>
+            </div>
+        </footer>
+
+
+        <!-- script for navbar mode mobile -->
+        <script src="js/nav_mobile.js"></script>
+
+        <!-- script swiper -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script src="js/swiper_service.js"></script>
+        <script src="js/swiper_category.js"></script>
+
+        <!-- script for faq -->
+        <script src="js/faq.js"></script>
+        
+
+        <!-- script js light box -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/js/lightbox-plus-jquery.js" integrity="sha512-C6X3/hskB+isJVpYkZ68yausQGoZnr7w41ps9fftfXSPhe51ygvgh8NW2b9XCxCpIMUku2BTUOd2JtswTkl29g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     </body>
 </html>
